@@ -32,18 +32,34 @@ Data stewards enter the profession in different ways. As the role is relatively 
 
 Several parties in the Netherlands work on strengthening data stewardship, by making it more visible (TDCCs), organising training (DCC’s, RDNL), making it required or providing funding (ZonMW, NWO, Open Science NL). You have read about these networks in Chapter 2. In the ‘Spotlight on’ series, Data Stewards explain how they got into the role, what they like about it and what they feel is lacking. See for instance:   
 
-- [Didi Lamers](https://tdcc.nl/spotlight-on-didi-lamers/) 
+[![Didi Lamers](/assets/img/Didi-Lamers.jpg)](https://tdcc.nl/spotlight-on-didi-lamers/) 
 
 - [Maria Vivas Romero](https://tdcc.nl/spotlight-on-maria-vivas-romero/) 
 
-- [Merel Postma](https://tdcc.nl/spotlight-on-merel-postema/) 
+[![Merel Postema](/assets/img/Merel-Postema.jpg)](https://tdcc.nl/spotlight-on-merel-postema/) 
 
 - [Kiana Moghaddam](https://tdcc.nl/spotlight-on-kiana-moghaddam/)
   
-- [Sergi Aguilo Castillo](https://tdcc.nl/spotlight-on-sergi-aguilo-castillo/)
+[![Sergi Aguilo Castillo](/assets/img/Sergi-Aguilo-Castillo.jpg)](https://tdcc.nl/spotlight-on-sergi-aguilo-castillo/)
 
-- [Paula Ramos-Silva](https://tdcc.nl/spotlight-on-paula-ramos-silva/)
+[![Paula Ramos-Silva](/assets/img/Paula-Ramos-Silva.jpg)](https://tdcc.nl/spotlight-on-paula-ramos-silva/)
+
 <br><br>
+
+In the following interview Karen illustrates her career path and what led her to become a Data Steward:
+
+<iframe
+    src="https://player.vimeo.com/video/1252403769"
+    width="640"
+    height="360"
+    frameborder="0"
+    allow="autoplay; fullscreen; picture-in-picture"
+    allowfullscreen>
+</iframe>
+ 
+
+If the video doesn't load, you can find it at [https://vimeo.com/1252403769](https://vimeo.com/1252403769/c1a0a5ccc0?share=copy&fl=sv&fe=ci ).
+
 
 <div style="
   background-color:#e8f4fd;
@@ -126,14 +142,6 @@ A national Rewards & Recognition programme works towards modernising the traditi
 </div>
 
 An global other network that practical tool to works on strengthening data  investigate the competencies and career track is the RDA working interest group Professionalising Data Stewardship. The [RDA Data Steward Career Tracks WG](https://www.rd-alliance.org/groups/data-steward-career-tracks-wg/activity/) proposes a systematic approach to data steward career development by creating a methodology for defining data steward profiles and developing sample personas, along with corresponding career pathways.  
-
-### 3.2.1 Practical examples from the community 
-
-In the following interviews, you will hear about the career development of (former) data stewards.  
-
-- Niek van Ulzen 
-
-- Karen Sap
 
 
 ## 3.3 Training & Capacity building
@@ -243,6 +251,19 @@ To become part of these communities and build your network, you can:
 * Learn from senior colleagues and institutional experts - More experienced colleagues can introduce you to relevant communities and provide guidance on where to find expertise. 
 
 * Engage with conferences and symposia - Events such as the International FAIR Convergence Symposium, RDA Plenaries, ELIXIR Europe conferences, and national Open Science days often function as informal training on how these networks operate. 
+
+
+## Final take aways
+
+To conclude, we share with you Karen’s and Niek’s advices for starting data stewards. 
+
+From their stories we learnt that the role looks different in every institution, and much depends on the people, tools, and support structures around you. Therefore, a good starting point is to understand the environment you're stepping into. Who will you be working with? Are there technical experts, research support staff, or experienced data stewards you can learn from? Is there already a well-established service, or will you be helping to build one from the ground up? Answering these questions can give you a much clearer picture of what the role will involve.
+
+Networking is essential. Join research data communities like the DSIG, the local Open Science community, or other local networks to learn from peers and stay connected to developments in the field.
+
+Next, invest in training. Courses such as those offered locally at the UMC’s, or nationally by Health-RI, RDNL and others, can help you develop essential skills and confidence. Because data stewardship is such a broad profession, it's worth exploring the full range of skills and competencies early on. At the same time, don't feel pressured to know everything. Take time to discover which areas interest you most. As your career develops, it can be helpful to focus on a few areas where you can build deeper expertise, rather than trying to be a specialist in everything.
+
+Finally, be aware that career paths for data stewards are not always clearly defined, particularly in academia. This means you often have a lot of freedom to shape your own development, but it also means that there may be little opportunities to grow. Building your network, making your work visible, and taking ownership of your professional development are therefore just as important as developing technical skills.
 
 ## Resources
 

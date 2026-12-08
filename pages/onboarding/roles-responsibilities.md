@@ -177,6 +177,18 @@ In 2021, a report that was written in the context of the National Programme Open
 </p>
 </div>
 
+In the following video, Niek talks about the competencies he developed over the years according to the RDNL competency framework for data professionals: 
+
+<iframe
+    src="https://player.vimeo.com/video/1252404829"
+    width="640"
+    height="360"
+    frameborder="0"
+    allow="autoplay; fullscreen; picture-in-picture"
+    allowfullscreen>
+</iframe>
+
+If the video doesn't load, you can find it at [https://vimeo.com/1252404829](https://vimeo.com/1252404829/2807041718?share=copy&fl=sv&fe=ci).
 
 ### 1.2.2 Different Work Contexts 
 
@@ -282,6 +294,19 @@ For more practical information about Data Steward roles and responsibilities in 
 </p>
 </div>
 
+In the following interview Niek tells us about his shift in roles and how different contexts and organizations have had an impact in his career development. 
+
+<iframe
+    src="https://player.vimeo.com/video/1252402294"
+    width="640"
+    height="360"
+    frameborder="0"
+    allow="autoplay; fullscreen; picture-in-picture"
+    allowfullscreen>
+</iframe>
+
+If the video doesn't load, you can find it at [https://vimeo.com/1252402294](https://vimeo.com/1252402294/1eaf073eac?share=copy&fl=sv&fe=ci).
+
 
 ## 1.3 Practical examples from the community 
 
@@ -296,13 +321,23 @@ frameborder="0"
 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
 allowfullscreen>
 </iframe>
-If the video doesn't load, you can find it at [www.youtube.com/watch?v=IcDv6iE3pYY](https://www.youtube.com/watch?v=IcDv6iE3pYY)
+If the video doesn't load, you can find it at [www.youtube.com/watch?v=IcDv6iE3pYY](https://www.youtube.com/watch?v=IcDv6iE3pYY).
 
 <br>
 
 Secondly, Karen Sap tells about her transition from researcher to a data steward in an academic medical centre.
 
-> 🚧 **Video will be uploaded soon.**
+<iframe
+    src="https://player.vimeo.com/video/1252402916"
+    width="640"
+    height="360"
+    frameborder="0"
+    allow="autoplay; fullscreen; picture-in-picture"
+    allowfullscreen>
+</iframe>
+
+If the video doesn't load, you can find it at [https://vimeo.com/video/1252402916](https://vimeo.com/1252402916/bade6a2655?share=copy&fl=sv&fe=ci).
+
 
 <div style="
   background-color:#e8f4fd;

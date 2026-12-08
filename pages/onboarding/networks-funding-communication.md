@@ -81,6 +81,19 @@ Even if you work in one field, say you work in LSH, it could still be that you a
 
 If you are new in your organisation and/or the role of data steward, you may still look for a predefined role for you specifically. In Chapter 1 <add link> you learned more on the many possible tasks for a data steward and to navigate what is expected from you in your role. It could be that your expertise (either the expertise you have or are building) would be beneficial in an LDCC and perhaps also in a TDCC, but... *How do you get involved?* 
 
+In the following video Karen tells about her experiences in the TDCC-LSH Fellowship Programme and the effect the program has on her career: 
+
+<iframe
+    src="https://player.vimeo.com/video/1252403377"
+    width="640"
+    height="360"
+    frameborder="0"
+    allow="autoplay; fullscreen; picture-in-picture"
+    allowfullscreen>
+</iframe>
+
+If the video doesn't load, you can find it at [https://vimeo.com/video/1252403377](https://vimeo.com/1252403377/fe227ae69c?share=copy&fl=sv&fe=ci).
+
 **Do you know the experts in your LDCC?**
 
 When you are familiar with one or some of the experts in the LDCC in your organisation, they could help you understand who else is part of the LDCC. Your organisation may have a list of people involved in the local network of experts and / or support services. 
