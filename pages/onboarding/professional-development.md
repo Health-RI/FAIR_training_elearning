@@ -34,42 +34,42 @@ Several parties in the Netherlands work on strengthening data stewardship, by ma
 
 <div class="spotlight-grid">
   <a class="spotlight-card" href="https://tdcc.nl/spotlight-on-didi-lamers/">
-    <img src="/assets/img/Didi-Lamers.jpg" alt="Didi Lamers">
+    <img src="{{ '/assets/img/Didi-Lamers.jpg' | relative_url }}" alt="Didi Lamers">
     <div class="spotlight-card__content">
       <strong>Didi Lamers</strong>
       <span>Read spotlight <span aria-hidden="true">&rarr;</span></span>
     </div>
   </a>
   <a class="spotlight-card" href="https://tdcc.nl/spotlight-on-maria-vivas-romero/">
-    <img src="/assets/img/Maria-Vivas-Romero.jpg" alt="Maria Vivas Romero">
+    <img src="{{ '/assets/img/Maria-Vivas-Romero.jpg' | relative_url }}" alt="Maria Vivas Romero">
     <div class="spotlight-card__content">
       <strong>Maria Vivas Romero</strong>
       <span>Read spotlight <span aria-hidden="true">&rarr;</span></span>
     </div>
   </a>
   <a class="spotlight-card" href="https://tdcc.nl/spotlight-on-merel-postema/">
-    <img src="/assets/img/Merel-Postema.jpg" alt="Merel Postema">
+    <img src="{{ '/assets/img/Merel-Postema.jpg' | relative_url }}" alt="Merel Postema">
     <div class="spotlight-card__content">
       <strong>Merel Postema</strong>
       <span>Read spotlight <span aria-hidden="true">&rarr;</span></span>
     </div>
   </a>
   <a class="spotlight-card" href="https://tdcc.nl/spotlight-on-kiana-moghaddam/">
-    <img src="/assets/img/Kiana-Moghaddam.jpg" alt="Kiana Moghaddam">
+    <img src="{{ '/assets/img/Kiana-Moghaddam.jpg' | relative_url }}" alt="Kiana Moghaddam">
     <div class="spotlight-card__content">
       <strong>Kiana Moghaddam</strong>
       <span>Read spotlight <span aria-hidden="true">&rarr;</span></span>
     </div>
   </a>
   <a class="spotlight-card" href="https://tdcc.nl/spotlight-on-sergi-aguilo-castillo/">
-    <img src="/assets/img/Sergi-Aguilo-Castillo.jpg" alt="Sergi Aguilo Castillo">
+    <img src="{{ '/assets/img/Sergi-Aguilo-Castillo.jpg' | relative_url }}" alt="Sergi Aguilo Castillo">
     <div class="spotlight-card__content">
       <strong>Sergi Aguilo Castillo</strong>
       <span>Read spotlight <span aria-hidden="true">&rarr;</span></span>
     </div>
   </a>
   <a class="spotlight-card" href="https://tdcc.nl/spotlight-on-paula-ramos-silva/">
-    <img src="/assets/img/Paula-Ramos-Silva.jpg" alt="Paula Ramos-Silva">
+    <img src="{{ '/assets/img/Paula-Ramos-Silva.jpg' | relative_url }}" alt="Paula Ramos-Silva">
     <div class="spotlight-card__content">
       <strong>Paula Ramos-Silva</strong>
       <span>Read spotlight <span aria-hidden="true">&rarr;</span></span>
