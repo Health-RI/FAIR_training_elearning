@@ -32,50 +32,50 @@ Data stewards enter the profession in different ways. As the role is relatively 
 
 Several parties in the Netherlands work on strengthening data stewardship, by making it more visible (TDCCs), organising training (DCC’s, RDNL), making it required or providing funding (ZonMW, NWO, Open Science NL). You have read about these networks in Chapter 2. In the ‘Spotlight on’ series, Data Stewards explain how they got into the role, what they like about it and what they feel is lacking. Click on their names to learn about their experiences:   
 
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://tdcc.nl/spotlight-on-didi-lamers/">
-        <img src="/assets/img/Didi-Lamers.jpg" width="250" alt="Didi Lamers">
-      </a><br>
-      Didi Lamers
-    </td>
-    <td align="center">
-      <a href="https://tdcc.nl/spotlight-on-maria-vivas-romero/">
-        <img src="/assets/img/Maria-Vivas-Romero.jpg" width="250" alt="Maria Vivas Romero">
-      </a><br>
-      Maria Vivas Romero
-    </td>
-    <td align="center">
-      <a href="https://tdcc.nl/spotlight-on-merel-postema/">
-        <img src="/assets/img/Merel-Postema.jpg" width="250" alt="Merel Postema">
-      </a><br>
-      Merel Postema
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <a href="https://tdcc.nl/spotlight-on-kiana-moghaddam/">
-        <img src="/assets/img/Kiana-Moghaddam.jpg" width="250" alt="Kiana Moghaddam">
-      </a><br>
-      Kiana Moghaddam
-    </td>
-    <td align="center">
-      <a href="https://tdcc.nl/spotlight-on-sergi-aguilo-castillo/">
-        <img src="/assets/img/Sergi-Aguilo-Castillo.jpg" width="250" alt="Sergi Aguilo Castillo">
-      </a><br>
-      Sergi Aguilo Castillo
-    </td>
-    <td align="center">
-      <a href="https://tdcc.nl/spotlight-on-paula-ramos-silva/">
-        <img src="/assets/img/Paula-Ramos-Silva.jpg" width="250" alt="Paula Ramos-Silva">
-      </a><br>
-      Paula Ramos-Silva
-    </td>
-  </tr>
-</table>
-
-<br><br>
+<div class="spotlight-grid">
+  <a class="spotlight-card" href="https://tdcc.nl/spotlight-on-didi-lamers/">
+    <img src="/assets/img/Didi-Lamers.jpg" alt="Didi Lamers">
+    <div class="spotlight-card__content">
+      <strong>Didi Lamers</strong>
+      <span>Read spotlight <span aria-hidden="true">&rarr;</span></span>
+    </div>
+  </a>
+  <a class="spotlight-card" href="https://tdcc.nl/spotlight-on-maria-vivas-romero/">
+    <img src="/assets/img/Maria-Vivas-Romero.jpg" alt="Maria Vivas Romero">
+    <div class="spotlight-card__content">
+      <strong>Maria Vivas Romero</strong>
+      <span>Read spotlight <span aria-hidden="true">&rarr;</span></span>
+    </div>
+  </a>
+  <a class="spotlight-card" href="https://tdcc.nl/spotlight-on-merel-postema/">
+    <img src="/assets/img/Merel-Postema.jpg" alt="Merel Postema">
+    <div class="spotlight-card__content">
+      <strong>Merel Postema</strong>
+      <span>Read spotlight <span aria-hidden="true">&rarr;</span></span>
+    </div>
+  </a>
+  <a class="spotlight-card" href="https://tdcc.nl/spotlight-on-kiana-moghaddam/">
+    <img src="/assets/img/Kiana-Moghaddam.jpg" alt="Kiana Moghaddam">
+    <div class="spotlight-card__content">
+      <strong>Kiana Moghaddam</strong>
+      <span>Read spotlight <span aria-hidden="true">&rarr;</span></span>
+    </div>
+  </a>
+  <a class="spotlight-card" href="https://tdcc.nl/spotlight-on-sergi-aguilo-castillo/">
+    <img src="/assets/img/Sergi-Aguilo-Castillo.jpg" alt="Sergi Aguilo Castillo">
+    <div class="spotlight-card__content">
+      <strong>Sergi Aguilo Castillo</strong>
+      <span>Read spotlight <span aria-hidden="true">&rarr;</span></span>
+    </div>
+  </a>
+  <a class="spotlight-card" href="https://tdcc.nl/spotlight-on-paula-ramos-silva/">
+    <img src="/assets/img/Paula-Ramos-Silva.jpg" alt="Paula Ramos-Silva">
+    <div class="spotlight-card__content">
+      <strong>Paula Ramos-Silva</strong>
+      <span>Read spotlight <span aria-hidden="true">&rarr;</span></span>
+    </div>
+  </a>
+</div>
 
 In the following interview Karen illustrates her career path and what led her to become a Data Steward:
 

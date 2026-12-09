@@ -7,7 +7,7 @@ subitems:
         url: onboarding-overview
       - title: "Roles & Responsibilities"
         url: roles-responsibilities
-      - title: "Networks, Funding & Communication"
+      - title: "Networks & Funding"
         url: networks-funding-communication
       - title: "Professional Development"
         url: professional-development
