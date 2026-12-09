@@ -30,19 +30,50 @@ The NPOS report from 2021 was the first big step towards defining and profession
 
 Data stewards enter the profession in different ways. As the role is relatively new, people often learn by chance about the role while they do research themselves. They get interested in making sure that their data is well kept and reused by others. Others come from a different background, already working as a research supporter or in a library role connected to Open Science or having worked in a commercial setting in a data management or data analytics role. The fact that data stewards are increasingly visible and recognised, contributes to the attractiveness of the job. Also, as the number of data stewards in academia have grown over time, new colleagues join existing teams and networks and can learn from their peers, instead of inventing the wheel themselves as they did in the early years of data stewardship. Being part of a team offers the opportunity to specialize in an area of your choice. Furthermore, the community organizes itself the training they feel is needed for effective data stewardship (see 3.3).
 
-Several parties in the Netherlands work on strengthening data stewardship, by making it more visible (TDCCs), organising training (DCC’s, RDNL), making it required or providing funding (ZonMW, NWO, Open Science NL). You have read about these networks in Chapter 2. In the ‘Spotlight on’ series, Data Stewards explain how they got into the role, what they like about it and what they feel is lacking. See for instance:   
+Several parties in the Netherlands work on strengthening data stewardship, by making it more visible (TDCCs), organising training (DCC’s, RDNL), making it required or providing funding (ZonMW, NWO, Open Science NL). You have read about these networks in Chapter 2. In the ‘Spotlight on’ series, Data Stewards explain how they got into the role, what they like about it and what they feel is lacking. Click on their names to learn about their experiences:   
 
-[![Didi Lamers](/assets/img/Didi-Lamers.jpg)](https://tdcc.nl/spotlight-on-didi-lamers/) 
-
-- [Maria Vivas Romero](https://tdcc.nl/spotlight-on-maria-vivas-romero/) 
-
-[![Merel Postema](/assets/img/Merel-Postema.jpg)](https://tdcc.nl/spotlight-on-merel-postema/) 
-
-- [Kiana Moghaddam](https://tdcc.nl/spotlight-on-kiana-moghaddam/)
-  
-[![Sergi Aguilo Castillo](/assets/img/Sergi-Aguilo-Castillo.jpg)](https://tdcc.nl/spotlight-on-sergi-aguilo-castillo/)
-
-[![Paula Ramos-Silva](/assets/img/Paula-Ramos-Silva.jpg)](https://tdcc.nl/spotlight-on-paula-ramos-silva/)
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://tdcc.nl/spotlight-on-didi-lamers/">
+        <img src="/assets/img/Didi-Lamers.jpg" width="250" alt="Didi Lamers">
+      </a><br>
+      Didi Lamers
+    </td>
+    <td align="center">
+      <a href="https://tdcc.nl/spotlight-on-maria-vivas-romero/">
+        <img src="/assets/img/Maria-Vivas-Romero.jpg" width="250" alt="Maria Vivas Romero">
+      </a><br>
+      Maria Vivas Romero
+    </td>
+    <td align="center">
+      <a href="https://tdcc.nl/spotlight-on-merel-postema/">
+        <img src="/assets/img/Merel-Postema.jpg" width="250" alt="Merel Postema">
+      </a><br>
+      Merel Postema
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <a href="https://tdcc.nl/spotlight-on-kiana-moghaddam/">
+        <img src="/assets/img/Kiana-Moghaddam.jpg" width="250" alt="Kiana Moghaddam">
+      </a><br>
+      Kiana Moghaddam
+    </td>
+    <td align="center">
+      <a href="https://tdcc.nl/spotlight-on-sergi-aguilo-castillo/">
+        <img src="/assets/img/Sergi-Aguilo-Castillo.jpg" width="250" alt="Sergi Aguilo Castillo">
+      </a><br>
+      Sergi Aguilo Castillo
+    </td>
+    <td align="center">
+      <a href="https://tdcc.nl/spotlight-on-paula-ramos-silva/">
+        <img src="/assets/img/Paula-Ramos-Silva.jpg" width="250" alt="Paula Ramos-Silva">
+      </a><br>
+      Paula Ramos-Silva
+    </td>
+  </tr>
+</table>
 
 <br><br>
 
@@ -57,9 +88,7 @@ In the following interview Karen illustrates her career path and what led her to
     allowfullscreen>
 </iframe>
  
-
 If the video doesn't load, you can find it at [https://vimeo.com/1252403769](https://vimeo.com/1252403769/c1a0a5ccc0?share=copy&fl=sv&fe=ci ).
-
 
 <div style="
   background-color:#e8f4fd;
@@ -253,7 +282,7 @@ To become part of these communities and build your network, you can:
 * Engage with conferences and symposia - Events such as the International FAIR Convergence Symposium, RDA Plenaries, ELIXIR Europe conferences, and national Open Science days often function as informal training on how these networks operate. 
 
 
-## Final take aways
+## 3.4 Advice from your peers
 
 To conclude, we share with you Karen’s and Niek’s advices for starting data stewards. 
 

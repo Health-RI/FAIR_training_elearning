@@ -14,9 +14,9 @@ Learn about the data steward role, key responsibilities, and required competenci
 
 **[Start Chapter 1](roles-responsibilities)**
 
-### [Chapter 2: Networks, Funding & Communication](networks-funding-communication)
+### [Chapter 2: Networks & Funding](networks-funding-communication)
 
-Understand the Health-RI Network structure, funding mechanisms, and communication strategies.
+Understand the structure of the national data stewardship network, as well as national and international funding schemes
 
 **[Start Chapter 2](networks-funding-communication)**
 

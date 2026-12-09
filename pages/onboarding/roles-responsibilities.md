@@ -369,4 +369,4 @@ If the video doesn't load, you can find it at [https://vimeo.com/video/125240291
 
 [3] Hansen, K. K., White, A., Horton, L., Koteska, B., Rauste, P., & van Leersum, N. (2025). Data Steward: Minimum Viable Skills Profile. Zenodo. [https://doi.org/10.5281/zenodo.16760455](https://doi.org/10.5281/zenodo.16760455).
 
-**Navigation:** [Back to Overview](onboarding-overview) | [Next Chapter: Networks, Funding & Communication](networks-funding-communication)
+**Navigation:** [Back to Overview](onboarding-overview) | [Next Chapter: Networks & Funding](networks-funding-communication)
